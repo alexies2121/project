@@ -169,12 +169,31 @@
       <section class="contact container" id="contact">
         <p class="eyebrow"><span></span> Get in touch</p>
         <h2>Have a project in mind?</h2>
-        <a class="button button-primary" href="mailto:hello@example.com">
-          hello@example.com
-          <svg viewBox="0 0 20 20" aria-hidden="true">
-            <path d="M4 10h12M11 5l5 5-5 5" />
-          </svg>
-        </a>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <label>
+              Your name
+              <input name="name" type="text" autocomplete="name" maxlength="80" required />
+            </label>
+            <label>
+              Email address
+              <input name="email" type="email" autocomplete="email" maxlength="254" required />
+            </label>
+          </div>
+          <label>
+            Tell me about your project
+            <textarea name="message" rows="5" minlength="10" maxlength="5000" required></textarea>
+          </label>
+          <div class="form-submit">
+            <button class="button button-primary" type="submit">
+              Send message
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" />
+              </svg>
+            </button>
+            <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
       </section>
     </main>
 
